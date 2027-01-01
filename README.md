@@ -50,3 +50,7 @@ chart.invalidate(); // refresh
 # Tutorial
 
 [Here](https://github.com/PhilJay/MPAndroidChart-Realm/wiki/Realm.io-database-integration), you can find a full guide on how to plot data from Realm.io database with MPAndroidChart from scratch.
+
+# More from the author
+
+[Sightline for Mac](https://sightlinemac.com/) takes screenshots and records your screen, with editors for both images and videos.
